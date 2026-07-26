@@ -193,10 +193,10 @@ function render(){
           <div class="law-title">📝 Αυτούσιο Κείμενο Άρθρου</div>
           <div class="law-content">${d.lawText || 'Δεν έχει καταχωρηθεί αυτούσιο κείμενο.'}</div>
         </div>
-        ${d.notes ? `<div class="law-text-box" style="margin-top:10px;border-left:4px solid #f59e0b">
+        <div class="law-text-box" style="margin-top:10px;border-left:4px solid #f59e0b">
           <div class="law-title">💡 Ερμηνεία / Παρατηρήσεις</div>
-          <div class="law-content">${d.notes}</div>
-        </div>` : ""}
+          <div class="law-content">${d.notes || 'Δεν έχει καταχωρηθεί ερμηνεία ή παρατήρηση ακόμη.'}</div>
+        </div>
       </div>
     </div>`;
   }).join("");
